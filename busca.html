@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscar Bairros - BuscaBairro</title>
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="favicon (4).ico" type="image/x-icon">
+  <!-- Ícones Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      background-color: #b13ba2;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+      font-size: 20px;
+    }
+    main {
+      flex: 1;
+      padding: 20px;
+    }
+    .busca {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .busca input {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    .busca button {
+      background-color: #e369ce;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .busca button:hover {
+      background-color: #a32183;
+    }
+    .avaliacoes {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .avaliacao {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .avaliacao h3 {
+      margin: 0 0 5px 0;
+      color: #b13ba2;
+    }
+    .avaliacao p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+    .estrelas {
+      color: #FFD700;
+      margin-bottom: 5px;
+    }
+    nav {
+      background-color: #fff;
+      border-top: 1px solid #ddd;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+    nav a {
+      color: #555;
+      font-size: 20px;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    nav a span {
+      font-size: 12px;
+      margin-top: 2px;
+    }
+    nav a.active {
+      color: #b82e9c;
+    }
+  </style>
+</head>
+<body>
+  <header>Buscar Bairros</header>
+
+  <main>
+    <!-- Campo de busca -->
+    <div class="busca">
+      <input type="text" placeholder="Digite o nome do bairro">
+      <button><i class="fa-solid fa-search"></i> Buscar</button>
+    </div>
+
+    <!-- Avaliações de moradores -->
+    <section class="avaliacoes">
+      <div class="avaliacao">
+        <h3>Bairro Centro</h3>
+        <div class="estrelas">★★★★★</div>
+        <p><strong>Maria:</strong> Moro aqui há 15 anos, é um bairro muito tranquilo e com fácil acesso a tudo!</p>
+      </div>
+
+      <div class="avaliacao">
+        <h3>Bairro Jardim das Flores</h3>
+        <div class="estrelas">★★★★☆</div>
+        <p><strong>Carlos:</strong> Ótimo para famílias, mas o trânsito pode ser intenso nos horários de pico.</p>
+      </div>
+
+      <div class="avaliacao">
+        <h3>Bairro Bela Vista</h3>
+        <div class="estrelas">★★★☆☆</div>
+        <p><strong>Joana:</strong> Bom custo-benefício, mas falta comércio perto de casa.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Menu inferior -->
+  <nav>
+    <a href="index.html"><i class="fa-solid fa-house"></i><span>Início</span></a>
+    <a href="quemsomos.html"><i class="fa-solid fa-users"></i><span>Quem somos</span></a>
+    <a href="busca.html" class="active"><i class="fa-solid fa-map-location-dot"></i><span>Buscar</span></a>
+    <a href="contato.html"><i class="fa-solid fa-envelope"></i><span>Contato</span></a>
+  </nav>
+</body>
+</html>
+
